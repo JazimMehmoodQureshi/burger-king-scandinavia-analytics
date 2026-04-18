@@ -75,6 +75,15 @@ requests, pandas, geopy   # weather extraction via Open-Meteo
 
 ---
 
+## 📓 Live Rendered Notebooks
+
+Full R Markdown outputs rendered as interactive HTML:
+
+- [Data cleaning & preparation](https://JazimMehmoodQureshi.github.io/burger-king-scandinavia-analytics/html/cleaning_and_preparing.html)
+- [Regression & regression tree](https://JazimMehmoodQureshi.github.io/burger-king-scandinavia-analytics/html/regression.html)
+- [Clustering (PCA + HClust + K-Means)](https://JazimMehmoodQureshi.github.io/burger-king-scandinavia-analytics/html/clustering.html)
+- [Final visualizations](https://JazimMehmoodQureshi.github.io/burger-king-scandinavia-analytics/html/final_Viz.html)
+
 ## 🔧 The Data Pipeline — How 60 Raw Files Became `final_df`
 
 The project's biggest engineering challenge was turning messy, multi-source raw inputs into a clean, enriched, analysis-ready dataset. The pipeline below is what separates this work from a typical "kaggle-dataset" exercise.
